@@ -1,0 +1,4 @@
+# Large generated CSVs, intermediate tables, and spatial caches
+predictions_by_grid.csv
+main_filtered.csv
+exc_soil_crct_with_soil.csv
